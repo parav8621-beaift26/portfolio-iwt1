@@ -1,0 +1,1 @@
+Parav Goyal Resume Website\n\nFiles: index.html, style.css, script.js, avatar.png\nOpen index.html in a browser to view the resume.\nEdit the text in index.html and styles in style.css as needed.\n
